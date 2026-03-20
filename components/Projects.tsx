@@ -51,7 +51,7 @@ const projects = [
     description:
       'AWS infrastructure monitoring tool that tracks EC2, S3, and Lambda metrics. Sends alerts via email/SMS when thresholds are breached.',
     tags: ['AWS', 'Python', 'CloudWatch', 'SNS', 'Lambda'],
-    github: 'https://github.com/duleesha-w',
+    github: 'https://github.com/dule222/aws-monitor-dashboard',
     demo: null,
     label: 'Cloud',
   },
@@ -189,7 +189,7 @@ export default function Projects() {
         <div className="section-reveal mt-12 text-center">
           <p className="text-gray-500 text-sm mb-4">Want to see more of my work?</p>
           <a
-            href="https://github.com/duleesha-w"
+            href="https://github.com/dule222?tab=repositories"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 border border-[#1e1e2e] hover:border-[#2E74B5]/50 text-gray-300 hover:text-white rounded-lg text-sm font-medium transition-all hover:bg-[#2E74B5]/10 hover:-translate-y-0.5"
